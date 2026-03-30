@@ -148,6 +148,67 @@
       "bus": "Kaichuang Avenue (Sun Yat-sen Lingnan Hospital) stop — Routes 324, 333, 391, 506, 575, 943, 944, 946 and more"
     }
   },
+  "experts_page": {
+    "hero": {
+      "title": "Our Medical Experts",
+      "tagline": "Meet the distinguished specialists leading our Health Management Center — combining decades of clinical experience with world-class research."
+    },
+    "labels": {
+      "biography": "Biography",
+      "qualifications": "Honors & Qualifications",
+      "research": "Research Highlights",
+      "expertise": "Areas of Expertise",
+      "positions": "Professional Positions"
+    },
+    "expert1": {
+      "name": "Dr. Li Xing (李星)",
+      "title": "Director & Chief Physician",
+      "role": "Deputy Director (presiding), Health Management Center, Sun Yat-sen University Third Affiliated Hospital",
+      "bio": "Dr. Li Xing is a chief physician and master's supervisor with over 20 years of experience in health management, chronic disease prevention, and early cancer screening. Her health management research has been included in WHO guidelines, reflecting her international impact in the field. She specializes in designing personalized, cost-effective screening and health promotion plans.",
+      "qualifications": {
+        "q1": "Guangdong Special Support Plan for Young Talent in Science & Technology Innovation",
+        "q2": "Sun Yat-sen University Young Faculty Development Program & Outstanding Youth Reserve Talent (Category A)",
+        "q3": "Rated excellent in 7 annual hospital performance reviews (2012, 2013, 2016, 2017, 2019, 2020, 2024)",
+        "q4": "Health management research outcomes incorporated into WHO guidelines"
+      },
+      "research": {
+        "r1": "7 first/corresponding author publications in Nature Medicine and other SCI Zone 1 journals",
+        "r2": "H-index 26 (top 1% nationally); 2 NSFC grants and 5 Guangdong provincial grants",
+        "r3": "Research focus: health management, chronic disease prevention, and tumor early screening"
+      },
+      "expertise": "Personalized and cost-effective health screening plans, chronic disease prevention and control, early cancer screening, and comprehensive health promotion strategies.",
+      "stats": {
+        "years": "Years Experience",
+        "publications": "SCI Zone 1 Papers"
+      }
+    },
+    "expert2": {
+      "name": "Lin Miaoxia (林妙霞)",
+      "title": "Deputy Chief Physician",
+      "degree": "Internal Medicine, Master's Degree",
+      "bio": "Lin Miaoxia is a deputy chief physician in preventive healthcare with nearly 30 years of experience in health checkups, health management, and preventive medicine. She possesses extensive clinical experience and is responsible for report review and medical quality control management at the center. She regularly conducts group health lectures and report Q&A sessions.",
+      "qualifications": {
+        "q1": "Standing Committee Member, Guangdong Health Management Society — Health Checkup Management Committee",
+        "q2": "Expert Committee Member, Tianhe District Health Management Quality Control Center",
+        "q3": "Author of over 20 academic papers; principal investigator on multiple provincial-level research projects"
+      },
+      "expertise": {
+        "e1": "Early screening of common and frequently occurring diseases",
+        "e2": "Chronic disease management: hypertension, diabetes, hyperlipidemia, hyperuricemia",
+        "e3": "Cardiovascular and cerebrovascular metabolic diseases, respiratory and digestive system diseases",
+        "e4": "Malignant tumor screening and prevention"
+      },
+      "positions": "Standing Committee Member of the Guangdong Health Management Society Health Checkup Management Committee; Expert Committee Member of the Tianhe District Health Management Quality Control Center.",
+      "stats": {
+        "years": "Years Experience",
+        "papers": "Publications"
+      }
+    },
+    "team": {
+      "title": "A World-Class Medical Team",
+      "description": "Our Health Management Center brings together senior specialists and experienced physicians from the Third Affiliated Hospital of Sun Yat-sen University — one of China's top-ranked medical institutions. Every health report is personally reviewed by our expert team, ensuring the highest standards of diagnostic accuracy and patient care. We are committed to providing international clients with comprehensive, evidence-based health management services."
+    }
+  },
   "footer": {
     "contact": "Contact Us",
     "address": "Tianhe Road No. 600, Tianhe District, Guangzhou, China",

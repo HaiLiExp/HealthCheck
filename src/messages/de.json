@@ -148,6 +148,67 @@
       "bus": "Haltestelle Kaichuang Avenue (Sun Yat-sen Lingnan Hospital) — Linien 324, 333, 391, 506, 575, 943, 944, 946 und mehr"
     }
   },
+  "experts_page": {
+    "hero": {
+      "title": "Unsere Medizinischen Experten",
+      "tagline": "Lernen Sie die herausragenden Spezialisten kennen, die unser Gesundheitsmanagement-Zentrum leiten — jahrzehntelange klinische Erfahrung kombiniert mit erstklassiger Forschung."
+    },
+    "labels": {
+      "biography": "Biografie",
+      "qualifications": "Auszeichnungen & Qualifikationen",
+      "research": "Forschungshighlights",
+      "expertise": "Fachgebiete",
+      "positions": "Berufliche Positionen"
+    },
+    "expert1": {
+      "name": "Dr. Li Xing (李星)",
+      "title": "Direktorin & Chefärztin",
+      "role": "Stellvertretende Direktorin (leitend), Gesundheitsmanagement-Zentrum, Drittes Angeschlossenes Krankenhaus der Sun Yat-sen Universität",
+      "bio": "Dr. Li Xing ist Chefärztin und Betreuerin von Masterstudierenden mit über 20 Jahren Erfahrung in Gesundheitsmanagement, Prävention chronischer Krankheiten und Krebs-Früherkennung. Ihre Forschungsergebnisse im Gesundheitsmanagement wurden in WHO-Richtlinien aufgenommen, was ihre internationale Bedeutung unterstreicht. Sie ist spezialisiert auf die Entwicklung personalisierter, kosteneffizienter Vorsorge- und Gesundheitsförderungspläne.",
+      "qualifications": {
+        "q1": "Guangdong-Sonderförderprogramm für junge Talente in wissenschaftlicher und technologischer Innovation",
+        "q2": "Nachwuchsförderungsprogramm der Sun Yat-sen Universität und Herausragendes Nachwuchstalent (Kategorie A)",
+        "q3": "In 7 jährlichen Krankenhausbewertungen als exzellent eingestuft (2012, 2013, 2016, 2017, 2019, 2020, 2024)",
+        "q4": "Forschungsergebnisse im Gesundheitsmanagement in WHO-Richtlinien aufgenommen"
+      },
+      "research": {
+        "r1": "7 Erst-/Korrespondenzautor-Publikationen in Nature Medicine und anderen SCI-Zone-1-Zeitschriften",
+        "r2": "H-Index 26 (Top 1% national); 2 NSFC-Förderungen und 5 Provinzförderungen aus Guangdong",
+        "r3": "Forschungsschwerpunkte: Gesundheitsmanagement, Prävention chronischer Krankheiten und Tumor-Früherkennung"
+      },
+      "expertise": "Personalisierte und kosteneffiziente Vorsorge-Pläne, Prävention und Kontrolle chronischer Krankheiten, Krebs-Früherkennung und umfassende Strategien zur Gesundheitsförderung.",
+      "stats": {
+        "years": "Jahre Erfahrung",
+        "publications": "SCI-Zone-1-Artikel"
+      }
+    },
+    "expert2": {
+      "name": "Lin Miaoxia (林妙霞)",
+      "title": "Stellvertretende Chefärztin",
+      "degree": "Innere Medizin, Masterabschluss",
+      "bio": "Lin Miaoxia ist stellvertretende Chefärztin für Präventivmedizin mit fast 30 Jahren Erfahrung in Gesundheitsvorsorge, Gesundheitsmanagement und Präventivmedizin. Sie verfügt über umfassende klinische Erfahrung und ist verantwortlich für die Berichtsüberprüfung und das medizinische Qualitätsmanagement im Zentrum. Sie führt regelmäßig Gruppengesundheitsvorträge und Berichtsbesprechungen durch.",
+      "qualifications": {
+        "q1": "Ständiges Ausschussmitglied, Guangdong Gesundheitsmanagement-Gesellschaft — Ausschuss für Gesundheitsvorsorge-Management",
+        "q2": "Mitglied des Expertenausschusses, Qualitätskontrollzentrum für Gesundheitsmanagement im Bezirk Tianhe",
+        "q3": "Autorin von über 20 wissenschaftlichen Arbeiten; Hauptforscherin bei mehreren Forschungsprojekten auf Provinzebene"
+      },
+      "expertise": {
+        "e1": "Früherkennung häufiger und verbreiteter Erkrankungen",
+        "e2": "Management chronischer Krankheiten: Bluthochdruck, Diabetes, Hyperlipidämie, Hyperurikämie",
+        "e3": "Kardiovaskuläre und zerebrovaskuläre Stoffwechselerkrankungen, Atemwegs- und Verdauungskrankheiten",
+        "e4": "Screening und Prävention bösartiger Tumore"
+      },
+      "positions": "Ständiges Ausschussmitglied des Ausschusses für Gesundheitsvorsorge-Management der Guangdong Gesundheitsmanagement-Gesellschaft; Mitglied des Expertenausschusses des Qualitätskontrollzentrums für Gesundheitsmanagement im Bezirk Tianhe.",
+      "stats": {
+        "years": "Jahre Erfahrung",
+        "papers": "Publikationen"
+      }
+    },
+    "team": {
+      "title": "Ein Medizinisches Team von Weltklasse",
+      "description": "Unser Gesundheitsmanagement-Zentrum vereint erfahrene Fachärzte und Spezialisten des Dritten Angeschlossenen Krankenhauses der Sun Yat-sen Universität — einer der bestbewerteten medizinischen Einrichtungen Chinas. Jeder Gesundheitsbericht wird persönlich von unserem Expertenteam überprüft, um höchste Standards diagnostischer Genauigkeit zu gewährleisten. Wir setzen uns dafür ein, unseren internationalen Patienten umfassende, evidenzbasierte Gesundheitsmanagement-Dienste zu bieten."
+    }
+  },
   "footer": {
     "contact": "Kontakt",
     "address": "Tianhe Road Nr. 600, Bezirk Tianhe, Guangzhou, China",

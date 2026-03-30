@@ -148,6 +148,67 @@
       "bus": "Arrêt avenue Kaichuang (Sun Yat-sen Lingnan Hospital) — Lignes 324, 333, 391, 506, 575, 943, 944, 946 et plus"
     }
   },
+  "experts_page": {
+    "hero": {
+      "title": "Nos Experts Médicaux",
+      "tagline": "Découvrez les spécialistes distingués qui dirigent notre Centre de Gestion de la Santé — alliant des décennies d'expérience clinique à une recherche de classe mondiale."
+    },
+    "labels": {
+      "biography": "Biographie",
+      "qualifications": "Distinctions et qualifications",
+      "research": "Recherche scientifique",
+      "expertise": "Domaines d'expertise",
+      "positions": "Fonctions professionnelles"
+    },
+    "expert1": {
+      "name": "Dr. Li Xing (李星)",
+      "title": "Directrice et médecin en chef",
+      "role": "Directrice adjointe (responsable), Centre de Gestion de la Santé, Troisième Hôpital Affilié de l'Université Sun Yat-sen",
+      "bio": "Le Dr Li Xing est médecin en chef et directrice de thèse avec plus de 20 ans d'expérience en gestion de la santé, prévention des maladies chroniques et dépistage précoce du cancer. Ses recherches en gestion de la santé ont été intégrées aux directives de l'OMS, reflétant son impact international. Elle est spécialisée dans la conception de plans de dépistage personnalisés et économiques.",
+      "qualifications": {
+        "q1": "Plan de soutien spécial du Guangdong pour les jeunes talents en innovation scientifique et technologique",
+        "q2": "Programme de développement des jeunes enseignants de l'Université Sun Yat-sen et talent d'excellence réserve (Catégorie A)",
+        "q3": "Évaluée excellente lors de 7 évaluations annuelles de performance hospitalière (2012, 2013, 2016, 2017, 2019, 2020, 2024)",
+        "q4": "Résultats de recherche en gestion de la santé intégrés aux directives de l'OMS"
+      },
+      "research": {
+        "r1": "7 publications en premier/correspondant auteur dans Nature Medicine et d'autres revues SCI Zone 1",
+        "r2": "H-index 26 (top 1% national) ; 2 subventions NSFC et 5 subventions provinciales du Guangdong",
+        "r3": "Axes de recherche : gestion de la santé, prévention des maladies chroniques et dépistage précoce des tumeurs"
+      },
+      "expertise": "Plans de dépistage personnalisés et économiques, prévention et contrôle des maladies chroniques, dépistage précoce du cancer et stratégies globales de promotion de la santé.",
+      "stats": {
+        "years": "Ans d'expérience",
+        "publications": "Articles SCI Zone 1"
+      }
+    },
+    "expert2": {
+      "name": "Lin Miaoxia (林妙霞)",
+      "title": "Médecin en chef adjoint",
+      "degree": "Master en médecine interne",
+      "bio": "Lin Miaoxia est médecin en chef adjoint en médecine préventive avec près de 30 ans d'expérience en bilans de santé, gestion de la santé et médecine préventive. Elle possède une vaste expérience clinique et est responsable de la révision des rapports et du contrôle qualité médical au centre. Elle anime régulièrement des conférences de santé et des sessions de questions-réponses.",
+      "qualifications": {
+        "q1": "Membre permanent du comité, Société de gestion de la santé du Guangdong — Comité de gestion des bilans de santé",
+        "q2": "Membre du comité d'experts, Centre de contrôle qualité de la gestion de la santé du district de Tianhe",
+        "q3": "Auteure de plus de 20 articles académiques ; chercheuse principale sur plusieurs projets de recherche provinciaux"
+      },
+      "expertise": {
+        "e1": "Dépistage précoce des maladies courantes et fréquentes",
+        "e2": "Gestion des maladies chroniques : hypertension, diabète, hyperlipidémie, hyperuricémie",
+        "e3": "Maladies métaboliques cardiovasculaires et cérébrovasculaires, maladies respiratoires et digestives",
+        "e4": "Dépistage et prévention des tumeurs malignes"
+      },
+      "positions": "Membre permanent du comité de gestion des bilans de santé de la Société de gestion de la santé du Guangdong ; Membre du comité d'experts du Centre de contrôle qualité de la gestion de la santé du district de Tianhe.",
+      "stats": {
+        "years": "Ans d'expérience",
+        "papers": "Publications"
+      }
+    },
+    "team": {
+      "title": "Une Équipe Médicale de Classe Mondiale",
+      "description": "Notre Centre de Gestion de la Santé réunit des spécialistes seniors et des médecins expérimentés du Troisième Hôpital Affilié de l'Université Sun Yat-sen — l'une des institutions médicales les mieux classées de Chine. Chaque rapport de santé est personnellement examiné par notre équipe d'experts, garantissant les plus hauts standards de précision diagnostique. Nous nous engageons à fournir à nos clients internationaux des services de gestion de la santé complets et fondés sur des preuves."
+    }
+  },
   "footer": {
     "contact": "Contactez-nous",
     "address": "600 Tianhe Road, District de Tianhe, Guangzhou, Chine",
