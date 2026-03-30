@@ -8,7 +8,7 @@
 - [x] Task-004: Experts page with specialist profiles (commit: 16fa522)
 - [x] Task-005: Services page with dynamic routing and screening details (commit: 80cd8c1)
 - [x] Task-006: Multilingual system polish and config consolidation (commit: 8220b46)
-- [x] Task-007: Vercel deployment preparation and README update (commit: pending)
+- [x] Task-007: Vercel deployment preparation and README update (commit: cf6bc0a)
 
 ## Current Iteration
 
