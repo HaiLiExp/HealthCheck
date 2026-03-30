@@ -1,0 +1,12 @@
+{
+  "site": {
+    "title": "高端健康体检中心",
+    "description": "国际健康筛查与专家咨询"
+  },
+  "nav": {
+    "home": "首页",
+    "hospital": "医院",
+    "experts": "专家",
+    "services": "服务"
+  }
+}

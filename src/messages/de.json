@@ -1,0 +1,12 @@
+{
+  "site": {
+    "title": "Premium-Gesundheitszentrum",
+    "description": "Internationale Gesundheitsvorsorge und Facharztberatung"
+  },
+  "nav": {
+    "home": "Startseite",
+    "hospital": "Krankenhaus",
+    "experts": "Experten",
+    "services": "Dienstleistungen"
+  }
+}

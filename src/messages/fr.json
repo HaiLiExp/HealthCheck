@@ -1,0 +1,12 @@
+{
+  "site": {
+    "title": "Centre de Bilan de Santé Premium",
+    "description": "Dépistage de santé international et consultations spécialisées"
+  },
+  "nav": {
+    "home": "Accueil",
+    "hospital": "Hôpital",
+    "experts": "Experts",
+    "services": "Services"
+  }
+}

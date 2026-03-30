@@ -1,0 +1,12 @@
+{
+  "site": {
+    "title": "Premium Health Check Center",
+    "description": "International health screening and specialist consultations"
+  },
+  "nav": {
+    "home": "Home",
+    "hospital": "Hospital",
+    "experts": "Experts",
+    "services": "Services"
+  }
+}
