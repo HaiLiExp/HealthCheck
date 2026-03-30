@@ -2,24 +2,29 @@
 
 ## Completed
 
-- [x] Task-001: Setup foundation with Next.js, i18n, and markdown loading (commit: a8afbd0)
+- [x] Task-001: Setup foundation with Next.js, i18n, and markdown loading (commit: 9608646)
+- [x] Task-002: Home page with hero, advantages, navigation and footer (commit: 185a9d4)
 
 ## Current Iteration
 
-- Iteration: 1
-- Working on: Task-001 (complete)
-- Started: 2026-03-30T00:00:00Z
+- Iteration: 2
+- Working on: Task-002 (Home Page)
+- Status: Complete
 
 ## Last Completed
 
-- Task-001: Setup Foundation
+- Task-002: Home Page
 - Tests: ✅ Build passing
 - Key decisions:
-  - Used Next.js 14 (App Router) with TypeScript and TailwindCSS
-  - next-intl v4 for i18n with 4 locales (en, cn, fr, de)
-  - Content directories moved to /content/ with symlink in /public/content/ for image serving
-  - Markdown loaded via gray-matter + remark + remark-html
-  - middleware.ts handles locale-based routing (Next.js 14 style)
+  - Navigation: client component with language switcher dropdown, hamburger mobile menu
+  - Footer: server component with contact info, quick links, copyright  
+  - Hero: gradient teal background, headline + subheadline + CTA
+  - Advantages: 4-card grid (Two-day check, VIP passage, Specialist review, Personalized plans)
+  - Hospital intro section with link to full hospital page
+  - Expert preview: 2 expert cards with link to experts page
+  - All 4 locales (en, cn, fr, de) fully translated
+  - Premium medical aesthetic: teal/white color scheme, clean typography
+  - Responsive layout with mobile hamburger menu
 
 ## Blockers
 
@@ -27,8 +32,8 @@
 
 ## Notes for Next Iteration
 
-- Content is in Chinese; EN/FR/DE translations are placeholders
-- Hospital has 11 PNG images, Expert has 1 PNG image
-- App Router structure: src/app/[locale]/layout.tsx + page.tsx
-- Markdown utility in src/lib/markdown.ts
-- Navigation helpers in src/i18n/navigation.ts (Link, redirect, usePathname, useRouter)
+- Navigation component at src/components/Navigation.tsx (client component)
+- Footer component at src/components/Footer.tsx (server component)
+- Layout wraps children with Navigation + Footer
+- Translation keys: site.*, nav.*, hero.*, advantages.*, hospital.*, experts.*, footer.*
+- Hospital/Experts/Services pages referenced in nav but not yet created (will 404)

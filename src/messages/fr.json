@@ -8,5 +8,56 @@
     "hospital": "Hôpital",
     "experts": "Experts",
     "services": "Services"
+  },
+  "hero": {
+    "headline": "Bilan de Santé Premium",
+    "subheadline": "Programmes complets de bilan de santé de classe mondiale au Troisième Hôpital Affilié de l'Université Sun Yat-sen, l'une des meilleures institutions médicales de Chine.",
+    "cta": "Découvrir nos Services"
+  },
+  "advantages": {
+    "title": "Pourquoi Nous Choisir",
+    "twoDay": {
+      "title": "Bilan Complet en Deux Jours",
+      "description": "Un dépistage de santé complet et approfondi réalisé en seulement deux jours — efficace et sans compromis."
+    },
+    "vip": {
+      "title": "Passage VIP",
+      "description": "Planification prioritaire avec personnel dédié, salles d'attente privées et aucune file d'attente."
+    },
+    "specialist": {
+      "title": "Examen par des Spécialistes",
+      "description": "Chaque résultat est personnellement examiné par des spécialistes seniors pour garantir un diagnostic précis."
+    },
+    "personalized": {
+      "title": "Plans Personnalisés",
+      "description": "Des plans de gestion de santé sur mesure adaptés à votre profil médical et vos objectifs."
+    }
+  },
+  "hospital": {
+    "title": "À Propos de l'Hôpital",
+    "description": "Le Centre de Gestion de la Santé du Troisième Hôpital Affilié de l'Université Sun Yat-sen est une institution intégrée combinant dépistage, évaluation et gestion de la santé. Doté d'équipements de pointe et de spécialistes reconnus internationalement, nous offrons des soins de classe mondiale à nos clients du monde entier.",
+    "learnMore": "En Savoir Plus"
+  },
+  "experts": {
+    "title": "Nos Experts",
+    "viewAll": "Voir Tous les Experts",
+    "expert1": {
+      "name": "Prof. Chen Wei",
+      "title": "Médecin en Chef, Centre de Gestion de la Santé",
+      "brief": "Plus de 25 ans d'expérience en médecine interne et santé préventive, spécialisé dans les bilans de santé complets pour les clients internationaux."
+    },
+    "expert2": {
+      "name": "Dr. Li Minghua",
+      "title": "Médecin en Chef Adjoint",
+      "brief": "Expert en dépistage cardiovasculaire et santé métabolique, avec une vaste expérience en programmes de santé pour cadres dirigeants."
+    }
+  },
+  "footer": {
+    "contact": "Contactez-nous",
+    "address": "600 Tianhe Road, District de Tianhe, Guangzhou, Chine",
+    "phone": "+86 20 8525 2000",
+    "email": "health@zsusysu.edu.cn",
+    "copyright": "© 2026 Centre de Gestion de la Santé, Troisième Hôpital Affilié de l'Université Sun Yat-sen. Tous droits réservés.",
+    "quickLinks": "Liens Rapides"
   }
 }

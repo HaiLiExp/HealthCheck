@@ -8,5 +8,56 @@
     "hospital": "Krankenhaus",
     "experts": "Experten",
     "services": "Dienstleistungen"
+  },
+  "hero": {
+    "headline": "Premium-Gesundheitsvorsorge",
+    "subheadline": "Erstklassige umfassende Gesundheits-Check-Programme am Dritten Angeschlossenen Krankenhaus der Sun Yat-sen Universität, einer der führenden medizinischen Einrichtungen Chinas.",
+    "cta": "Unsere Leistungen"
+  },
+  "advantages": {
+    "title": "Warum Sie uns wählen sollten",
+    "twoDay": {
+      "title": "Zwei-Tage-Komplett-Check",
+      "description": "Umfassende, gründliche Gesundheitsvorsorge in nur zwei Tagen — effizient und ohne Kompromisse."
+    },
+    "vip": {
+      "title": "VIP-Zugang",
+      "description": "Priorisierte Terminplanung mit persönlicher Betreuung, privaten Wartebereichen und ohne Wartezeiten."
+    },
+    "specialist": {
+      "title": "Fachärztliche Überprüfung",
+      "description": "Jedes Ergebnis wird persönlich von erfahrenen Fachärzten überprüft, um eine genaue Diagnose zu gewährleisten."
+    },
+    "personalized": {
+      "title": "Individuelle Pläne",
+      "description": "Maßgeschneiderte Gesundheitsmanagement-Pläne, abgestimmt auf Ihr individuelles medizinisches Profil und Ihre Ziele."
+    }
+  },
+  "hospital": {
+    "title": "Über das Krankenhaus",
+    "description": "Das Gesundheitsmanagement-Zentrum des Dritten Angeschlossenen Krankenhauses der Sun Yat-sen Universität ist eine integrierte Einrichtung, die Gesundheitsvorsorge, Bewertung und Management vereint. Ausgestattet mit modernster Technologie und international anerkannten Fachärzten bieten wir Patienten aus aller Welt erstklassige Betreuung.",
+    "learnMore": "Mehr Erfahren"
+  },
+  "experts": {
+    "title": "Unsere Experten",
+    "viewAll": "Alle Experten Anzeigen",
+    "expert1": {
+      "name": "Prof. Chen Wei",
+      "title": "Chefarzt, Gesundheitsmanagement-Zentrum",
+      "brief": "Über 25 Jahre Erfahrung in Innerer Medizin und Präventivmedizin, spezialisiert auf umfassende Gesundheitsbewertungen für internationale Patienten."
+    },
+    "expert2": {
+      "name": "Dr. Li Minghua",
+      "title": "Stellvertretender Chefarzt",
+      "brief": "Experte für kardiovaskuläre Vorsorge und Stoffwechselgesundheit, mit umfangreicher Erfahrung in Executive-Gesundheitsprogrammen."
+    }
+  },
+  "footer": {
+    "contact": "Kontakt",
+    "address": "Tianhe Road Nr. 600, Bezirk Tianhe, Guangzhou, China",
+    "phone": "+86 20 8525 2000",
+    "email": "health@zsusysu.edu.cn",
+    "copyright": "© 2026 Gesundheitsmanagement-Zentrum, Drittes Angeschlossenes Krankenhaus der Sun Yat-sen Universität. Alle Rechte vorbehalten.",
+    "quickLinks": "Schnellzugriff"
   }
 }

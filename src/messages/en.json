@@ -8,5 +8,56 @@
     "hospital": "Hospital",
     "experts": "Experts",
     "services": "Services"
+  },
+  "hero": {
+    "headline": "Premium Health Screening",
+    "subheadline": "World-class comprehensive health check programs at the Third Affiliated Hospital of Sun Yat-sen University, one of China's top medical institutions.",
+    "cta": "Explore Services"
+  },
+  "advantages": {
+    "title": "Why Choose Us",
+    "twoDay": {
+      "title": "Two-Day Comprehensive Check",
+      "description": "Complete, thorough health screening delivered in just two days — efficient and without compromise."
+    },
+    "vip": {
+      "title": "VIP Passage",
+      "description": "Priority scheduling with dedicated staff, private waiting areas, and zero queues."
+    },
+    "specialist": {
+      "title": "Specialist Review",
+      "description": "Every result is personally reviewed by senior specialists to ensure accurate diagnosis."
+    },
+    "personalized": {
+      "title": "Personalized Plans",
+      "description": "Custom health management plans tailored to your unique medical profile and goals."
+    }
+  },
+  "hospital": {
+    "title": "About the Hospital",
+    "description": "The Health Management Center of the Third Affiliated Hospital of Sun Yat-sen University is an integrated institution combining health screening, assessment, and management. Equipped with state-of-the-art facilities and internationally recognized specialists, we deliver world-class care to clients from around the globe.",
+    "learnMore": "Learn More"
+  },
+  "experts": {
+    "title": "Our Experts",
+    "viewAll": "View All Experts",
+    "expert1": {
+      "name": "Prof. Chen Wei",
+      "title": "Chief Physician, Health Management Center",
+      "brief": "Over 25 years of experience in internal medicine and preventive health, specializing in comprehensive health assessments for international clients."
+    },
+    "expert2": {
+      "name": "Dr. Li Minghua",
+      "title": "Associate Chief Physician",
+      "brief": "Expert in cardiovascular screening and metabolic health, with extensive experience in executive health programs."
+    }
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "address": "Tianhe Road No. 600, Tianhe District, Guangzhou, China",
+    "phone": "+86 20 8525 2000",
+    "email": "health@zsusysu.edu.cn",
+    "copyright": "© 2026 Health Management Center, Third Affiliated Hospital of Sun Yat-sen University. All rights reserved.",
+    "quickLinks": "Quick Links"
   }
 }
