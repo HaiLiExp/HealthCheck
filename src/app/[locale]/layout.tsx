@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getMessages, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import localFont from "next/font/local";
 import { routing } from "@/i18n/routing";
@@ -19,19 +19,24 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-export function generateStaticParams() {
-  return routing.locales.map((locale) => ({ locale }));
-}
-
-export const metadata: Metadata = {
-  title: "Premium Health Check Center",
-  description: "International health screening and specialist consultations",
-};
-
 type Props = {
   children: React.ReactNode;
   params: { locale: string };
 };
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = params;
+  const t = await getTranslations({ locale });
+
+  return {
+    title: t("site.title"),
+    description: t("site.description"),
+  };
+}
 
 export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = params;

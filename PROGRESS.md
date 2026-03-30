@@ -6,29 +6,27 @@
 - [x] Task-002: Home page with hero, advantages, navigation and footer (commit: 409f2b5)
 - [x] Task-003: Hospital page with gallery and structured content (commit: af09bfe)
 - [x] Task-004: Experts page with specialist profiles (commit: 16fa522)
-- [x] Task-005: Services page with dynamic routing and screening details (commit: 011607f)
+- [x] Task-005: Services page with dynamic routing and screening details (commit: 80cd8c1)
+- [x] Task-006: Multilingual system polish and config consolidation (commit: ac406c0)
 
 ## Current Iteration
 
-- Iteration: 5
-- Working on: Task-005 (Services Page)
-- Status: Complete
+- Iteration: 7
+- Working on: Task-007 (Deployment)
 
 ## Last Completed
 
-- Task-005: Services Page & Dynamic Routing
-- Tests: ✅ Build passing
+- Task-006: Multilingual System Polish & Config Consolidation
+- Tests: ✅ Build passing (35 static pages)
 - Key decisions:
-  - Services index page with 4 sections: hero, why screening, category cards, process timeline, CTA
-  - Dynamic route /services/[slug] with generateStaticParams for 4 slugs
-  - Slugs: cancer-screening, organ-ultrasound, cardiovascular-metabolic, respiratory-screening
-  - Detail pages: description, who should be screened, tests with frequencies, presentation placeholder
-  - Chinese content sourced from service.md (Chinese brackets for inline quotes to avoid JSON issues)
-  - All 4 locales fully translated with proper medical terminology
-  - Screening process shown as 5-step vertical timeline
-  - Category cards link to detail pages with hover effects
-  - Consistent teal/white premium aesthetic
-  - 16 static pages generated (4 slugs × 4 locales)
+  - Created src/i18n/config.ts with locale constants, types, and display names
+  - Updated routing.ts and Navigation.tsx to import from config (single source of truth)
+  - Fixed services pages using next/link → @/i18n/navigation Link for locale-aware routing
+  - Added generateMetadata to locale layout for locale-specific page titles/descriptions
+  - Verified all 210 translation keys match across en, cn, fr, de
+  - Language switcher works on desktop (dropdown) and mobile (button bar) with current locale highlighted
+  - html lang attribute correctly set per locale
+  - 35 static pages: 4 locales × (home + hospital + experts + services + 4 detail pages) + _not-found
 
 ## Blockers
 
@@ -36,8 +34,10 @@
 
 ## Notes for Next Iteration
 
-- Services page at src/app/[locale]/services/page.tsx
-- Detail pages at src/app/[locale]/services/[slug]/page.tsx
+- i18n config centralized in src/i18n/config.ts
+- All pages use locale-aware Link from @/i18n/navigation
+- Metadata is locale-specific via generateMetadata
+- Build output: 35 pages, all locales verified
 - Translation keys: services_page.* (hero, why, categories, process, cta, detail)
 - Presentation placeholders ready for future Reveal.js/video integration
 - All 5 pages (home, hospital, experts, services index, services detail) now active

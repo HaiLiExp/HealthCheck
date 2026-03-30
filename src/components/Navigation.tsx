@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { useLocale } from "next-intl";
 import { useState } from "react";
+import { locales } from "@/i18n/config";
 
 const localeLabels: Record<string, string> = {
   en: "EN",
@@ -11,8 +12,6 @@ const localeLabels: Record<string, string> = {
   fr: "FR",
   de: "DE",
 };
-
-const locales = ["en", "cn", "fr", "de"] as const;
 
 export default function Navigation() {
   const t = useTranslations();

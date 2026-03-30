@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 
 type Props = {
   params: { locale: string };
@@ -141,7 +141,7 @@ export default function ServicesPage({ params }: Props) {
             {categorySlugs.map(({ key, slug }) => (
               <Link
                 key={key}
-                href={`/${locale}/services/${slug}`}
+                href={`/services/${slug}`}
                 className="group bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-lg hover:border-teal-200 transition-all"
               >
                 <div className="w-14 h-14 bg-teal-50 rounded-full flex items-center justify-center mb-4 group-hover:bg-teal-100 transition-colors">
@@ -210,7 +210,7 @@ export default function ServicesPage({ params }: Props) {
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">{t("cta.title")}</h2>
           <p className="text-teal-100 text-lg mb-8 max-w-2xl mx-auto">{t("cta.desc")}</p>
           <Link
-            href={`/${locale}/hospital`}
+            href="/hospital"
             className="inline-flex items-center gap-2 bg-white text-teal-700 px-8 py-3 rounded-lg font-semibold hover:bg-teal-50 transition-colors shadow-lg"
           >
             {t("cta.button")}
