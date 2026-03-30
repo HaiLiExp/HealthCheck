@@ -209,6 +209,121 @@
       "description": "Our Health Management Center brings together senior specialists and experienced physicians from the Third Affiliated Hospital of Sun Yat-sen University — one of China's top-ranked medical institutions. Every health report is personally reviewed by our expert team, ensuring the highest standards of diagnostic accuracy and patient care. We are committed to providing international clients with comprehensive, evidence-based health management services."
     }
   },
+  "services_page": {
+    "hero": {
+      "title": "Our Health Screening Services",
+      "tagline": "Precision-targeted screening programs designed for working adults — early detection, early prevention, early treatment."
+    },
+    "why": {
+      "title": "Why Health Screening Matters",
+      "subtitle": "The key to a longer, higher-quality life",
+      "stat_intro": "According to China's CDC and authoritative medical guidelines, the top three causes of death are:",
+      "cause1": "Cardiovascular & Cerebrovascular Disease",
+      "cause2": "Malignant Tumors (Cancer)",
+      "cause3": "Chronic Respiratory Disease",
+      "stat_detail": "These three causes account for over 70% of all deaths. Working adults (25–59) face high stress, irregular schedules, and dietary imbalance — making this the critical \"high-risk accumulation period\" where disease develops silently.",
+      "value_title": "The Core Value of Screening",
+      "value_desc": "Health screening is your first line of defense for longevity. Through scientific screening, precancerous lesions, vascular plaques, and blood sugar abnormalities can be detected early — when intervention costs are low and outcomes are excellent.",
+      "behavior_title": "Healthy Behaviors, Longer Life",
+      "behavior_desc": "Screening finds problems; healthy behaviors solve and prevent them. Our center provides personalized health behavior guidance including diet, exercise, smoking cessation, and stress management to help you live not just longer, but healthier."
+    },
+    "categories": {
+      "title": "Core Screening Categories",
+      "subtitle": "Targeted, cost-effective screening focused on China's major causes of death and disability",
+      "cancer": {
+        "title": "Cancer Screening",
+        "desc": "Comprehensive tumor screening targeting high-incidence cancers in working adults — digestive tract, women's cancers, liver cancer, and optional genetic testing.",
+        "link": "View Details"
+      },
+      "ultrasound": {
+        "title": "Organ Ultrasound Screening",
+        "desc": "Core organ ultrasound covering liver, gallbladder, pancreas, kidneys, urogenital system, and thyroid to detect structural abnormalities early.",
+        "link": "View Details"
+      },
+      "cardiovascular": {
+        "title": "Cardiovascular & Metabolic Screening",
+        "desc": "Targeted screening for the #1 cause of death — blood pressure, lipids, glucose, ECG, and enhanced carotid ultrasound for those over 40.",
+        "link": "View Details"
+      },
+      "respiratory": {
+        "title": "Chronic Respiratory Screening",
+        "desc": "Low-dose CT and pulmonary function testing for early detection of respiratory disease, especially for smokers and those with occupational exposure.",
+        "link": "View Details"
+      }
+    },
+    "process": {
+      "title": "Closed-Loop Screening Process",
+      "subtitle": "Complete health management from screening to follow-up",
+      "step1": { "title": "Precision Screening", "desc": "Comprehensive, targeted examinations based on your risk profile" },
+      "step2": { "title": "Abnormal Result Alert", "desc": "Immediate notification and expert consultation for any concerning findings" },
+      "step3": { "title": "Green Channel Referral", "desc": "Priority access to hospital specialists for further diagnosis" },
+      "step4": { "title": "Personalized Intervention", "desc": "Custom treatment and lifestyle modification plans" },
+      "step5": { "title": "Follow-up Tracking", "desc": "Regular monitoring, health education, and plan adjustments" }
+    },
+    "cta": {
+      "title": "Take Control of Your Health",
+      "desc": "Book your comprehensive health screening today. Early detection saves lives.",
+      "button": "Contact Us to Book"
+    },
+    "detail": {
+      "back": "Back to Services",
+      "who_title": "Who Should Get Screened",
+      "tests_title": "Specific Tests & Frequencies",
+      "presentation_title": "Educational Presentation",
+      "presentation_placeholder": "Presentation coming soon",
+      "cancer": {
+        "title": "Cancer Screening",
+        "subtitle": "Targeted Tumor Detection Program",
+        "description": "Our cancer screening program is specifically designed to detect high-incidence tumors in working adults at the earliest possible stage. By focusing on the most common cancers affecting Chinese adults, we provide precision screening that maximizes detection while minimizing unnecessary tests.",
+        "who": "Working adults aged 25–59, especially those with family history of cancer, hepatitis B carriers, women aged 30+, and individuals with lifestyle risk factors (smoking, alcohol, high-stress jobs).",
+        "tests": {
+          "t1": "Gastroscopy — every 3–5 years (digestive tract cancer screening)",
+          "t2": "Colonoscopy — every 5–10 years (colorectal cancer screening)",
+          "t3": "Fecal Occult Blood Test — annually",
+          "t4": "Tumor Markers (CEA, CA199, CA724) — annually",
+          "t5": "Cervical Cancer Screening (TCT + HPV) — every 3 years (women)",
+          "t6": "Breast Ultrasound — annually; Mammography every 2 years after age 40 (women)",
+          "t7": "Tumor Markers for Women (CA153, CA125) — annually",
+          "t8": "AFP + Liver Ultrasound — every 6–12 months (hepatitis B high-risk groups)",
+          "t9": "Genetic Testing (BRCA1/BRCA2, APC, p53) — optional, for those with family history"
+        }
+      },
+      "ultrasound": {
+        "title": "Organ Ultrasound Screening",
+        "subtitle": "Key Organ Imaging Program",
+        "description": "Comprehensive ultrasound screening of core organs to detect structural abnormalities, tumors, and other pathological changes. Covers the abdominal organs, urogenital system, and thyroid — the most critical areas aligned with China's top causes of death.",
+        "who": "All working adults as part of routine screening. Frequency can be reduced to every 2 years if consecutive results are normal.",
+        "tests": {
+          "t1": "Abdominal Ultrasound — liver, gallbladder, pancreas, kidneys (annually; every 2 years if normal)",
+          "t2": "Urogenital Ultrasound — uterus & adnexa (women) / urinary system (men) (annually; every 2 years if normal)",
+          "t3": "Thyroid Ultrasound — annually; every 2 years after 2 consecutive normal results"
+        }
+      },
+      "cardiovascular": {
+        "title": "Cardiovascular & Metabolic Screening",
+        "subtitle": "Heart, Brain & Metabolic Disease Prevention",
+        "description": "Targeting the #1 and #4 causes of death in China, this screening program detects hidden cardiovascular risk and metabolic abnormalities. Basic tests are performed annually, with enhanced screening for those over 40 to detect vascular plaque and prevent stroke and heart attack.",
+        "who": "All working adults aged 25–59. Enhanced screening with carotid ultrasound recommended for those aged 40+ or with hypertension, diabetes, hyperlipidemia, or family history of cardiovascular disease.",
+        "tests": {
+          "t1": "Blood Pressure Measurement — annually",
+          "t2": "Lipid Panel (total cholesterol, triglycerides, LDL, HDL) — annually",
+          "t3": "Fasting Blood Glucose + HbA1c — annually",
+          "t4": "12-Lead ECG — annually",
+          "t5": "Carotid Artery Ultrasound — every 2 years (for ages 40+, detects vascular plaque)"
+        }
+      },
+      "respiratory": {
+        "title": "Chronic Respiratory Screening",
+        "subtitle": "Lung Health Assessment Program",
+        "description": "Focused on the #3 cause of death in China, this screening targets individuals at risk for chronic respiratory disease. Low-dose spiral CT detects lung nodules and early-stage lung cancer, while pulmonary function testing identifies obstructive and restrictive lung disease.",
+        "who": "Long-term smokers, individuals with dust/chemical occupational exposure, those with family history of respiratory disease, and adults aged 40+ with chronic cough or shortness of breath.",
+        "tests": {
+          "t1": "Low-Dose Spiral CT — annually (every 2 years if normal)",
+          "t2": "Pulmonary Function Test (Spirometry) — annually"
+        }
+      }
+    }
+  },
   "footer": {
     "contact": "Contact Us",
     "address": "Tianhe Road No. 600, Tianhe District, Guangzhou, China",

@@ -209,6 +209,121 @@
       "description": "Notre Centre de Gestion de la Santé réunit des spécialistes seniors et des médecins expérimentés du Troisième Hôpital Affilié de l'Université Sun Yat-sen — l'une des institutions médicales les mieux classées de Chine. Chaque rapport de santé est personnellement examiné par notre équipe d'experts, garantissant les plus hauts standards de précision diagnostique. Nous nous engageons à fournir à nos clients internationaux des services de gestion de la santé complets et fondés sur des preuves."
     }
   },
+  "services_page": {
+    "hero": {
+      "title": "Nos Services de Dépistage Santé",
+      "tagline": "Programmes de dépistage de précision conçus pour les actifs — détection précoce, prévention précoce, traitement précoce."
+    },
+    "why": {
+      "title": "Pourquoi le Dépistage est Essentiel",
+      "subtitle": "La clé d'une vie plus longue et de meilleure qualité",
+      "stat_intro": "Selon le CDC chinois et les directives médicales de référence, les trois premières causes de décès sont :",
+      "cause1": "Maladies cardiovasculaires et cérébrovasculaires",
+      "cause2": "Tumeurs malignes (cancer)",
+      "cause3": "Maladies respiratoires chroniques",
+      "stat_detail": "Ces trois causes représentent plus de 70% de tous les décès. Les actifs (25-59 ans) font face au stress, aux horaires irréguliers et au déséquilibre alimentaire — c'est la période critique d'accumulation des risques où la maladie se développe silencieusement.",
+      "value_title": "La Valeur Fondamentale du Dépistage",
+      "value_desc": "Le dépistage est votre première ligne de défense pour la longévité. Grâce au dépistage scientifique, les lésions précancéreuses, les plaques vasculaires et les anomalies glycémiques peuvent être détectées tôt — quand les coûts d'intervention sont faibles et les résultats excellents.",
+      "behavior_title": "Comportements Sains, Vie Plus Longue",
+      "behavior_desc": "Le dépistage identifie les problèmes ; les comportements sains les résolvent et les préviennent. Notre centre fournit des conseils personnalisés en matière d'alimentation, d'exercice, de sevrage tabagique et de gestion du stress pour vous aider à vivre non seulement plus longtemps, mais en meilleure santé."
+    },
+    "categories": {
+      "title": "Catégories de Dépistage",
+      "subtitle": "Dépistage ciblé et économique axé sur les principales causes de décès et d'invalidité en Chine",
+      "cancer": {
+        "title": "Dépistage du Cancer",
+        "desc": "Dépistage complet des tumeurs ciblant les cancers à forte incidence chez les actifs — voies digestives, cancers féminins, cancer du foie et tests génétiques optionnels.",
+        "link": "Voir les Détails"
+      },
+      "ultrasound": {
+        "title": "Échographie des Organes",
+        "desc": "Échographie des organes clés couvrant foie, vésicule, pancréas, reins, système urogénital et thyroïde pour détecter les anomalies structurelles.",
+        "link": "Voir les Détails"
+      },
+      "cardiovascular": {
+        "title": "Dépistage Cardiovasculaire & Métabolique",
+        "desc": "Dépistage ciblé de la 1ère cause de décès — tension artérielle, lipides, glycémie, ECG et échographie carotidienne renforcée après 40 ans.",
+        "link": "Voir les Détails"
+      },
+      "respiratory": {
+        "title": "Dépistage Respiratoire Chronique",
+        "desc": "Scanner faible dose et tests de fonction pulmonaire pour la détection précoce des maladies respiratoires, spécialement pour les fumeurs et personnes exposées professionnellement.",
+        "link": "Voir les Détails"
+      }
+    },
+    "process": {
+      "title": "Processus de Dépistage en Boucle Fermée",
+      "subtitle": "Gestion complète de la santé, du dépistage au suivi",
+      "step1": { "title": "Dépistage de Précision", "desc": "Examens complets et ciblés basés sur votre profil de risque" },
+      "step2": { "title": "Alerte Résultats Anormaux", "desc": "Notification immédiate et consultation d'experts pour tout résultat préoccupant" },
+      "step3": { "title": "Transfert Prioritaire", "desc": "Accès prioritaire aux spécialistes hospitaliers pour un diagnostic approfondi" },
+      "step4": { "title": "Intervention Personnalisée", "desc": "Plans de traitement et de modification du mode de vie sur mesure" },
+      "step5": { "title": "Suivi et Traçabilité", "desc": "Surveillance régulière, éducation à la santé et ajustements des plans" }
+    },
+    "cta": {
+      "title": "Prenez le Contrôle de Votre Santé",
+      "desc": "Réservez votre bilan de santé complet dès aujourd'hui. La détection précoce sauve des vies.",
+      "button": "Nous Contacter pour Réserver"
+    },
+    "detail": {
+      "back": "Retour aux Services",
+      "who_title": "Qui Devrait se Faire Dépister",
+      "tests_title": "Tests Spécifiques et Fréquences",
+      "presentation_title": "Présentation Éducative",
+      "presentation_placeholder": "Présentation à venir",
+      "cancer": {
+        "title": "Dépistage du Cancer",
+        "subtitle": "Programme de Détection Tumorale Ciblée",
+        "description": "Notre programme de dépistage du cancer est spécifiquement conçu pour détecter les tumeurs à forte incidence chez les actifs au stade le plus précoce possible. En ciblant les cancers les plus courants, nous maximisons la détection tout en minimisant les examens inutiles.",
+        "who": "Actifs de 25 à 59 ans, notamment ceux avec antécédents familiaux de cancer, porteurs d'hépatite B, femmes de 30 ans et plus, et personnes présentant des facteurs de risque (tabagisme, alcool, travail stressant).",
+        "tests": {
+          "t1": "Gastroscopie — tous les 3 à 5 ans (dépistage du cancer digestif)",
+          "t2": "Coloscopie — tous les 5 à 10 ans (dépistage du cancer colorectal)",
+          "t3": "Test de sang occulte fécal — annuel",
+          "t4": "Marqueurs tumoraux (CEA, CA199, CA724) — annuel",
+          "t5": "Dépistage du cancer du col (TCT + HPV) — tous les 3 ans (femmes)",
+          "t6": "Échographie mammaire — annuelle ; mammographie tous les 2 ans après 40 ans (femmes)",
+          "t7": "Marqueurs tumoraux féminins (CA153, CA125) — annuel",
+          "t8": "AFP + échographie hépatique — tous les 6 à 12 mois (groupes à haut risque hépatite B)",
+          "t9": "Test génétique (BRCA1/BRCA2, APC, p53) — optionnel, pour ceux avec antécédents familiaux"
+        }
+      },
+      "ultrasound": {
+        "title": "Échographie des Organes",
+        "subtitle": "Programme d'Imagerie des Organes Clés",
+        "description": "Échographie complète des organes principaux pour détecter les anomalies structurelles, tumeurs et autres modifications pathologiques. Couvre les organes abdominaux, le système urogénital et la thyroïde.",
+        "who": "Tous les actifs dans le cadre du dépistage de routine. La fréquence peut être réduite à tous les 2 ans si les résultats consécutifs sont normaux.",
+        "tests": {
+          "t1": "Échographie abdominale — foie, vésicule, pancréas, reins (annuelle ; tous les 2 ans si normal)",
+          "t2": "Échographie urogénitale — utérus et annexes (femmes) / système urinaire (hommes) (annuelle ; tous les 2 ans si normal)",
+          "t3": "Échographie thyroïdienne — annuelle ; tous les 2 ans après 2 résultats normaux consécutifs"
+        }
+      },
+      "cardiovascular": {
+        "title": "Dépistage Cardiovasculaire & Métabolique",
+        "subtitle": "Prévention des Maladies du Cœur, du Cerveau et Métaboliques",
+        "description": "Ciblant les causes de décès n°1 et n°4 en Chine, ce programme détecte les risques cardiovasculaires cachés et les anomalies métaboliques. Tests de base annuels, avec dépistage renforcé après 40 ans pour détecter les plaques vasculaires.",
+        "who": "Tous les actifs de 25 à 59 ans. Dépistage renforcé avec échographie carotidienne recommandé pour les 40 ans et plus ou avec hypertension, diabète, hyperlipidémie ou antécédents familiaux cardiovasculaires.",
+        "tests": {
+          "t1": "Mesure de la tension artérielle — annuelle",
+          "t2": "Bilan lipidique (cholestérol total, triglycérides, LDL, HDL) — annuel",
+          "t3": "Glycémie à jeun + HbA1c — annuel",
+          "t4": "ECG 12 dérivations — annuel",
+          "t5": "Échographie des artères carotides — tous les 2 ans (40 ans et plus, détection de plaques)"
+        }
+      },
+      "respiratory": {
+        "title": "Dépistage Respiratoire Chronique",
+        "subtitle": "Programme d'Évaluation de la Santé Pulmonaire",
+        "description": "Axé sur la 3ème cause de décès en Chine, ce dépistage cible les personnes à risque de maladie respiratoire chronique. Le scanner spiralé à faible dose détecte les nodules pulmonaires et le cancer du poumon précoce.",
+        "who": "Fumeurs de longue date, personnes exposées à la poussière/produits chimiques, antécédents familiaux de maladie respiratoire, et adultes de 40 ans et plus avec toux chronique ou essoufflement.",
+        "tests": {
+          "t1": "Scanner spiralé à faible dose — annuel (tous les 2 ans si normal)",
+          "t2": "Test de fonction pulmonaire (spirométrie) — annuel"
+        }
+      }
+    }
+  },
   "footer": {
     "contact": "Contactez-nous",
     "address": "600 Tianhe Road, District de Tianhe, Guangzhou, Chine",

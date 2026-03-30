@@ -209,6 +209,121 @@
       "description": "Unser Gesundheitsmanagement-Zentrum vereint erfahrene Fachärzte und Spezialisten des Dritten Angeschlossenen Krankenhauses der Sun Yat-sen Universität — einer der bestbewerteten medizinischen Einrichtungen Chinas. Jeder Gesundheitsbericht wird persönlich von unserem Expertenteam überprüft, um höchste Standards diagnostischer Genauigkeit zu gewährleisten. Wir setzen uns dafür ein, unseren internationalen Patienten umfassende, evidenzbasierte Gesundheitsmanagement-Dienste zu bieten."
     }
   },
+  "services_page": {
+    "hero": {
+      "title": "Unsere Gesundheits-Screening-Dienste",
+      "tagline": "Präzise Vorsorgeprogramme für Berufstätige — Früherkennung, Frühprävention, Frühbehandlung."
+    },
+    "why": {
+      "title": "Warum Gesundheitsvorsorge Wichtig ist",
+      "subtitle": "Der Schlüssel zu einem längeren Leben mit höherer Lebensqualität",
+      "stat_intro": "Laut Chinas CDC und maßgeblichen medizinischen Leitlinien sind die drei häufigsten Todesursachen:",
+      "cause1": "Herz-Kreislauf- und Gefäßerkrankungen",
+      "cause2": "Bösartige Tumore (Krebs)",
+      "cause3": "Chronische Atemwegserkrankungen",
+      "stat_detail": "Diese drei Ursachen machen über 70% aller Todesfälle aus. Berufstätige (25–59) stehen unter hohem Stress, haben unregelmäßige Zeitpläne und unausgewogene Ernährung — dies ist die kritische Phase der Risikoakkumulation, in der Krankheiten sich still entwickeln.",
+      "value_title": "Der Kernwert der Vorsorge",
+      "value_desc": "Gesundheitsvorsorge ist Ihre erste Verteidigungslinie für ein langes Leben. Durch wissenschaftliches Screening können Krebsvorstufen, Gefäßplaques und Blutzuckeranomalien frühzeitig erkannt werden — wenn die Interventionskosten gering und die Ergebnisse hervorragend sind.",
+      "behavior_title": "Gesundes Verhalten, Längeres Leben",
+      "behavior_desc": "Vorsorge findet Probleme; gesundes Verhalten löst und verhindert sie. Unser Zentrum bietet personalisierte Gesundheitsberatung zu Ernährung, Bewegung, Raucherentwöhnung und Stressbewältigung — damit Sie nicht nur länger, sondern auch gesünder leben."
+    },
+    "categories": {
+      "title": "Kern-Screening-Kategorien",
+      "subtitle": "Zielgerichtetes, kosteneffizientes Screening fokussiert auf Chinas Haupttodesursachen",
+      "cancer": {
+        "title": "Krebsvorsorge",
+        "desc": "Umfassende Tumorvorsorge für häufige Krebsarten bei Berufstätigen — Verdauungstrakt, Frauenkrebse, Leberkrebs und optionelle Gentests.",
+        "link": "Details Ansehen"
+      },
+      "ultrasound": {
+        "title": "Organ-Ultraschall-Screening",
+        "desc": "Ultraschall der Kernorgane — Leber, Gallenblase, Bauchspeicheldrüse, Nieren, Urogenitalsystem und Schilddrüse zur Früherkennung struktureller Anomalien.",
+        "link": "Details Ansehen"
+      },
+      "cardiovascular": {
+        "title": "Herz-Kreislauf- & Stoffwechsel-Screening",
+        "desc": "Zielgerichtetes Screening der häufigsten Todesursache — Blutdruck, Lipide, Blutzucker, EKG und erweiterte Karotis-Ultraschall ab 40 Jahren.",
+        "link": "Details Ansehen"
+      },
+      "respiratory": {
+        "title": "Chronische Atemwegs-Vorsorge",
+        "desc": "Niedrigdosis-CT und Lungenfunktionstest zur Früherkennung von Atemwegserkrankungen, besonders für Raucher und beruflich Exponierte.",
+        "link": "Details Ansehen"
+      }
+    },
+    "process": {
+      "title": "Geschlossener Vorsorge-Kreislauf",
+      "subtitle": "Vollständiges Gesundheitsmanagement von der Vorsorge bis zur Nachsorge",
+      "step1": { "title": "Präzisions-Screening", "desc": "Umfassende, zielgerichtete Untersuchungen basierend auf Ihrem Risikoprofil" },
+      "step2": { "title": "Abnormale Befund-Warnung", "desc": "Sofortige Benachrichtigung und Expertenberatung bei besorgniserregenden Ergebnissen" },
+      "step3": { "title": "Prioritäre Überweisung", "desc": "Bevorzugter Zugang zu Krankenhausfachärzten für weitere Diagnose" },
+      "step4": { "title": "Personalisierte Intervention", "desc": "Individuelle Behandlungs- und Lebensstiländerungspläne" },
+      "step5": { "title": "Nachsorge-Tracking", "desc": "Regelmäßige Überwachung, Gesundheitsaufklärung und Plananpassungen" }
+    },
+    "cta": {
+      "title": "Übernehmen Sie die Kontrolle über Ihre Gesundheit",
+      "desc": "Buchen Sie noch heute Ihr umfassendes Gesundheits-Screening. Früherkennung rettet Leben.",
+      "button": "Kontaktieren Sie Uns zur Buchung"
+    },
+    "detail": {
+      "back": "Zurück zu den Diensten",
+      "who_title": "Wer Sollte Sich Untersuchen Lassen",
+      "tests_title": "Spezifische Tests und Häufigkeiten",
+      "presentation_title": "Informationspräsentation",
+      "presentation_placeholder": "Präsentation in Kürze verfügbar",
+      "cancer": {
+        "title": "Krebsvorsorge",
+        "subtitle": "Gezieltes Tumorerkennungsprogramm",
+        "description": "Unser Krebsvorsorgeprogramm ist speziell darauf ausgelegt, häufig auftretende Tumore bei Berufstätigen im frühestmöglichen Stadium zu erkennen. Durch Fokussierung auf die häufigsten Krebsarten maximieren wir die Erkennung bei minimalen unnötigen Untersuchungen.",
+        "who": "Berufstätige im Alter von 25–59 Jahren, insbesondere mit Krebsvorgeschichte in der Familie, Hepatitis-B-Träger, Frauen ab 30 und Personen mit Risikofaktoren (Rauchen, Alkohol, stressreiche Arbeit).",
+        "tests": {
+          "t1": "Gastroskopie — alle 3–5 Jahre (Magen-Darm-Krebs-Screening)",
+          "t2": "Koloskopie — alle 5–10 Jahre (Darmkrebs-Screening)",
+          "t3": "Stuhl-Okkultbluttest — jährlich",
+          "t4": "Tumormarker (CEA, CA199, CA724) — jährlich",
+          "t5": "Gebärmutterhalskrebs-Screening (TCT + HPV) — alle 3 Jahre (Frauen)",
+          "t6": "Brust-Ultraschall — jährlich; Mammographie alle 2 Jahre ab 40 (Frauen)",
+          "t7": "Weibliche Tumormarker (CA153, CA125) — jährlich",
+          "t8": "AFP + Leber-Ultraschall — alle 6–12 Monate (Hepatitis-B-Hochrisikogruppen)",
+          "t9": "Gentest (BRCA1/BRCA2, APC, p53) — optional, bei familiärer Vorbelastung"
+        }
+      },
+      "ultrasound": {
+        "title": "Organ-Ultraschall-Screening",
+        "subtitle": "Programm zur Bildgebung der Kernorgane",
+        "description": "Umfassendes Ultraschall-Screening der wichtigsten Organe zur Erkennung struktureller Anomalien, Tumore und anderer pathologischer Veränderungen. Abdeckung von Bauchorganen, Urogenitalsystem und Schilddrüse.",
+        "who": "Alle Berufstätigen als Routinevorsorge. Häufigkeit kann auf alle 2 Jahre reduziert werden bei aufeinanderfolgend normalen Ergebnissen.",
+        "tests": {
+          "t1": "Abdomen-Ultraschall — Leber, Gallenblase, Bauchspeicheldrüse, Nieren (jährlich; alle 2 Jahre bei Normalbefund)",
+          "t2": "Urogenital-Ultraschall — Gebärmutter & Adnexe (Frauen) / Harnsystem (Männer) (jährlich; alle 2 Jahre bei Normalbefund)",
+          "t3": "Schilddrüsen-Ultraschall — jährlich; alle 2 Jahre nach 2 aufeinanderfolgenden Normalbefunden"
+        }
+      },
+      "cardiovascular": {
+        "title": "Herz-Kreislauf- & Stoffwechsel-Screening",
+        "subtitle": "Prävention von Herz-, Hirn- und Stoffwechselerkrankungen",
+        "description": "Gezielt gegen die Todesursachen Nr. 1 und Nr. 4 in China erkennt dieses Programm versteckte kardiovaskuläre Risiken und Stoffwechselanomalien. Basistests jährlich, erweiterte Vorsorge ab 40 zur Erkennung von Gefäßplaques.",
+        "who": "Alle Berufstätigen von 25–59 Jahren. Erweitertes Screening mit Karotis-Ultraschall empfohlen ab 40 oder bei Bluthochdruck, Diabetes, Hyperlipidämie oder familiärer Vorbelastung.",
+        "tests": {
+          "t1": "Blutdruckmessung — jährlich",
+          "t2": "Lipidprofil (Gesamtcholesterin, Triglyzeride, LDL, HDL) — jährlich",
+          "t3": "Nüchternblutzucker + HbA1c — jährlich",
+          "t4": "12-Kanal-EKG — jährlich",
+          "t5": "Karotis-Ultraschall — alle 2 Jahre (ab 40, Erkennung von Gefäßplaques)"
+        }
+      },
+      "respiratory": {
+        "title": "Chronische Atemwegs-Vorsorge",
+        "subtitle": "Programm zur Lungengesundheitsbewertung",
+        "description": "Fokussiert auf die 3. Todesursache in China, richtet sich dieses Screening an Personen mit Risiko für chronische Atemwegserkrankungen. Niedrigdosis-Spiral-CT erkennt Lungenknoten und Lungenkrebs im Frühstadium.",
+        "who": "Langzeitraucher, beruflich staubexponierte Personen, familiäre Vorbelastung mit Atemwegserkrankungen, und Erwachsene ab 40 mit chronischem Husten oder Atemnot.",
+        "tests": {
+          "t1": "Niedrigdosis-Spiral-CT — jährlich (alle 2 Jahre bei Normalbefund)",
+          "t2": "Lungenfunktionstest (Spirometrie) — jährlich"
+        }
+      }
+    }
+  },
   "footer": {
     "contact": "Kontakt",
     "address": "Tianhe Road Nr. 600, Bezirk Tianhe, Guangzhou, China",

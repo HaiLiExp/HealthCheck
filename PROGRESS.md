@@ -5,27 +5,30 @@
 - [x] Task-001: Setup foundation with Next.js, i18n, and markdown loading (commit: 9608646)
 - [x] Task-002: Home page with hero, advantages, navigation and footer (commit: 409f2b5)
 - [x] Task-003: Hospital page with gallery and structured content (commit: af09bfe)
-- [x] Task-004: Experts page with specialist profiles (commit: 62d42bf)
+- [x] Task-004: Experts page with specialist profiles (commit: 16fa522)
+- [x] Task-005: Services page with dynamic routing and screening details (commit: 011607f)
 
 ## Current Iteration
 
 - Iteration: 5
-- Working on: Next task (TBD)
+- Working on: Task-005 (Services Page)
+- Status: Complete
 
 ## Last Completed
 
-- Task-004: Experts Page
+- Task-005: Services Page & Dynamic Routing
 - Tests: ✅ Build passing
 - Key decisions:
-  - Two expert profile cards: Dr. Li Xing (with photo) and Lin Miaoxia (with stylized avatar placeholder)
-  - Responsive grid layout: photo/stats on left, details on right (stacked on mobile)
-  - Expert 1: full bio, qualifications (4 items), research highlights (3 items), expertise, stats (20+ years, 7 SCI papers, H-index 26)
-  - Expert 2: full bio, qualifications (3 items), expertise areas (4 items), professional positions, stats (30 years, 20+ papers)
-  - Team introduction section with world-class team description
-  - All 4 locales (en, cn, fr, de) fully translated
-  - CN translations sourced directly from original expert.md content
-  - Image served from /content/expert/expert1.png via public symlink
-  - Consistent teal/white premium medical aesthetic matching hospital page
+  - Services index page with 4 sections: hero, why screening, category cards, process timeline, CTA
+  - Dynamic route /services/[slug] with generateStaticParams for 4 slugs
+  - Slugs: cancer-screening, organ-ultrasound, cardiovascular-metabolic, respiratory-screening
+  - Detail pages: description, who should be screened, tests with frequencies, presentation placeholder
+  - Chinese content sourced from service.md (Chinese brackets for inline quotes to avoid JSON issues)
+  - All 4 locales fully translated with proper medical terminology
+  - Screening process shown as 5-step vertical timeline
+  - Category cards link to detail pages with hover effects
+  - Consistent teal/white premium aesthetic
+  - 16 static pages generated (4 slugs × 4 locales)
 
 ## Blockers
 
@@ -33,10 +36,11 @@
 
 ## Notes for Next Iteration
 
-- Hospital page at src/app/[locale]/hospital/page.tsx
-- Translation keys: hospital_page.* (hero, overview, facilities, services, honors, gallery, contact)
-- Navigation component at src/components/Navigation.tsx (client component)
-- Footer component at src/components/Footer.tsx (server component)
+- Services page at src/app/[locale]/services/page.tsx
+- Detail pages at src/app/[locale]/services/[slug]/page.tsx
+- Translation keys: services_page.* (hero, why, categories, process, cta, detail)
+- Presentation placeholders ready for future Reveal.js/video integration
+- All 5 pages (home, hospital, experts, services index, services detail) now active
 - Layout wraps children with Navigation + Footer
 - Hospital/Experts/Services pages referenced in nav — hospital done, experts/services still 404
 - Images use native img tags (not next/image) for symlinked public/content files
