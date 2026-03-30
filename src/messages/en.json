@@ -52,6 +52,102 @@
       "brief": "Expert in cardiovascular screening and metabolic health, with extensive experience in executive health programs."
     }
   },
+  "hospital_page": {
+    "hero": {
+      "title": "Health Management Center",
+      "tagline": "Third Affiliated Hospital of Sun Yat-sen University — World-class health screening and comprehensive management services"
+    },
+    "overview": {
+      "title": "Center Overview",
+      "philosophy": "Guided by the principle \"Health is priceless, prevention first\" and a commitment to medical ethics and excellence, the Health Management Center leverages the comprehensive medical strength of the Third Affiliated Hospital of Sun Yat-sen University to deliver high-quality health screening and management services.",
+      "tianhe": {
+        "name": "Tianhe Campus",
+        "details": "Located on the 4th floor of the hospital's main building, covering approximately 900 square meters. Provides a complete one-stop healthcare screening environment."
+      },
+      "luogang": {
+        "name": "Luogang Campus (Lingnan Hospital)",
+        "details": "Located on the 1st floor east wing of the Lingnan Hospital outpatient building, covering approximately 1,400 square meters. Modern facilities with a comfortable patient experience."
+      },
+      "stats": {
+        "area": "Total Area (sqm)",
+        "campuses": "Campus Locations",
+        "specialties": "Medical Specialties"
+      }
+    },
+    "facilities": {
+      "title": "Facilities & Equipment",
+      "subtitle": "State-of-the-art diagnostic equipment to meet diverse health screening needs",
+      "items": {
+        "ct": "Low-Dose Spiral CT",
+        "endoscopy": "HD Gastrointestinal Endoscopy",
+        "tumor_markers": "Auto Tumor Marker Testing",
+        "ultrasound": "Ultrasound Imaging",
+        "xray": "Digital X-Ray",
+        "mr": "MR Imaging"
+      },
+      "departments_title": "Clinical Departments",
+      "departments_desc": "The center offers specialized examinations including internal medicine, surgery, ophthalmology, ENT, and gynecology. Additional functional tests include ECG, body composition analysis, bone density testing, non-invasive diabetes screening, and early stroke detection. Laboratory services cover complete blood count, biochemistry, immunology, cytology, infectious disease markers, and comprehensive tumor marker panels."
+    },
+    "services": {
+      "title": "Our Services",
+      "items": {
+        "personal": {
+          "title": "Personal Health Check",
+          "desc": "Comprehensive individual health screening with customized packages based on personal and family history."
+        },
+        "group": {
+          "title": "Group Health Check",
+          "desc": "Corporate and organizational health screening programs with efficient scheduling and consolidated reporting."
+        },
+        "entry": {
+          "title": "Entry Physical Exam",
+          "desc": "Employment and civil service entry physical examinations meeting all regulatory requirements."
+        },
+        "chronic": {
+          "title": "Chronic Disease Management",
+          "desc": "Ongoing management for hypertension, hyperlipidemia, diabetes, and pre-cancerous conditions with personalized intervention plans."
+        },
+        "referral": {
+          "title": "Green Channel Referral",
+          "desc": "Priority referral to hospital specialists for serious findings — no queuing, direct access to expert consultation."
+        },
+        "followup": {
+          "title": "Follow-up & Tracking",
+          "desc": "Regular follow-up reminders, health manager tracking, and timely adjustment of intervention plans."
+        }
+      }
+    },
+    "honors": {
+      "title": "Academic Honors & Credentials",
+      "items": {
+        "0": "Health Management Discipline Construction & Innovation Center",
+        "1": "Diabetes Prevention Health Alliance Screening & Management Center",
+        "2": "Lung Cancer Prevention Health Alliance Guangdong Management Coordination Unit"
+      }
+    },
+    "gallery": {
+      "title": "Our Environment",
+      "image_alt": "Hospital facility"
+    },
+    "contact": {
+      "title": "Contact & Location",
+      "address_label": "Address & Contact",
+      "address": "No. 2693 Kaichuang Avenue, Huangpu District, Guangzhou",
+      "phone_label": "Phone",
+      "phone": "020-82179182",
+      "email_label": "Email",
+      "email": "2388968640@qq.com",
+      "hours_label": "Business Hours",
+      "hours_days": "Monday to Friday",
+      "hours_am": "Morning: 8:00 – 12:00",
+      "hours_pm": "Afternoon: 14:00 – 17:00",
+      "transit_label": "Getting Here",
+      "metro_label": "Metro",
+      "metro": "Line 6, Suyuan Station, Exit B",
+      "bus_label": "Bus",
+      "bus": "Kaichuang Avenue (Sun Yat-sen Lingnan Hospital) stop — Routes 324, 333, 391, 506, 575, 943, 944, 946 and more"
+    }
+  },
   "footer": {
     "contact": "Contact Us",
     "address": "Tianhe Road No. 600, Tianhe District, Guangzhou, China",

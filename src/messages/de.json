@@ -52,6 +52,102 @@
       "brief": "Experte für kardiovaskuläre Vorsorge und Stoffwechselgesundheit, mit umfangreicher Erfahrung in Executive-Gesundheitsprogrammen."
     }
   },
+  "hospital_page": {
+    "hero": {
+      "title": "Gesundheitsmanagement-Zentrum",
+      "tagline": "Drittes Angeschlossenes Krankenhaus der Sun Yat-sen Universität — Erstklassige Gesundheitsvorsorge und umfassende Managementdienste"
+    },
+    "overview": {
+      "title": "Über das Zentrum",
+      "philosophy": "Geleitet vom Grundsatz „Gesundheit ist unbezahlbar, Prävention zuerst“ und einem Bekenntnis zu medizinischer Ethik und Exzellenz nutzt das Gesundheitsmanagement-Zentrum die umfassende medizinische Kompetenz des Dritten Angeschlossenen Krankenhauses der Sun Yat-sen Universität, um hochwertige Gesundheitsvorsorge und Managementdienste anzubieten.",
+      "tianhe": {
+        "name": "Campus Tianhe",
+        "details": "Im 4. Stockwerk des Hauptgebäudes des Krankenhauses, ca. 900 Quadratmeter. Bietet eine umfassende Gesundheitsvorsorge-Umgebung aus einer Hand."
+      },
+      "luogang": {
+        "name": "Campus Luogang (Lingnan-Krankenhaus)",
+        "details": "Im Erdgeschoss, Ostflügel des ambulanten Gebäudes des Lingnan-Krankenhauses, ca. 1.400 Quadratmeter. Moderne Ausstattung mit komfortabler Patientenerfahrung."
+      },
+      "stats": {
+        "area": "Gesamtfläche (m²)",
+        "campuses": "Standorte",
+        "specialties": "Medizinische Fachgebiete"
+      }
+    },
+    "facilities": {
+      "title": "Einrichtungen & Ausstattung",
+      "subtitle": "Modernste Diagnosegeräte für vielfältige Gesundheitsvorsorge-Bedürfnisse",
+      "items": {
+        "ct": "Niedrigdosis-Spiral-CT",
+        "endoscopy": "HD-Gastrointestinale Endoskopie",
+        "tumor_markers": "Automatische Tumormarker-Tests",
+        "ultrasound": "Ultraschall-Bildgebung",
+        "xray": "Digitales Röntgen",
+        "mr": "MR-Bildgebung"
+      },
+      "departments_title": "Klinische Abteilungen",
+      "departments_desc": "Das Zentrum bietet Fachuntersuchungen in Innerer Medizin, Chirurgie, Augenheilkunde, HNO und Gynäkologie an. Funktionsdiagnostik umfasst EKG, Körperzusammensetzungsanalyse, Knochendichtemessung, nicht-invasives Diabetes-Screening und Schlaganfall-Früherkennung. Labordienste: Blutbild, Biochemie, Immunologie, Zytologie, Infektionsmarker und umfassende Tumormarker-Panels."
+    },
+    "services": {
+      "title": "Unsere Leistungen",
+      "items": {
+        "personal": {
+          "title": "Persönlicher Gesundheitscheck",
+          "desc": "Umfassende individuelle Gesundheitsvorsorge mit maßgeschneiderten Paketen basierend auf persönlicher und familiärer Vorgeschichte."
+        },
+        "group": {
+          "title": "Gruppen-Gesundheitscheck",
+          "desc": "Gesundheitsvorsorge-Programme für Unternehmen und Organisationen mit effizienter Terminplanung und zusammengefassten Berichten."
+        },
+        "entry": {
+          "title": "Einstellungsuntersuchung",
+          "desc": "Einstellungs- und Beamtenuntersuchungen gemäß allen behördlichen Anforderungen."
+        },
+        "chronic": {
+          "title": "Chronische Krankheitsverwaltung",
+          "desc": "Laufendes Management von Bluthochdruck, Hyperlipidämie, Diabetes und Krebsvorstufen mit personalisierten Interventionsplänen."
+        },
+        "referral": {
+          "title": "Prioritäre Überweisung",
+          "desc": "Vorrangige Überweisung an Krankenhausfachärzte bei schwerwiegenden Befunden — ohne Wartezeit, direkter Zugang zu Experten."
+        },
+        "followup": {
+          "title": "Nachsorge & Verfolgung",
+          "desc": "Regelmäßige Erinnerungen an Kontrollen, Betreuung durch Gesundheitsmanager und zeitnahe Anpassung der Interventionspläne."
+        }
+      }
+    },
+    "honors": {
+      "title": "Akademische Auszeichnungen",
+      "items": {
+        "0": "Zentrum für Disziplinaufbau und Innovation im Gesundheitsmanagement",
+        "1": "Diabetes-Präventions-Gesundheitsallianz Screening- und Managementzentrum",
+        "2": "Lungenkrebs-Präventions-Gesundheitsallianz Guangdong Koordinationseinheit"
+      }
+    },
+    "gallery": {
+      "title": "Unsere Umgebung",
+      "image_alt": "Krankenhauseinrichtung"
+    },
+    "contact": {
+      "title": "Kontakt & Standort",
+      "address_label": "Adresse & Kontakt",
+      "address": "Kaichuang Avenue Nr. 2693, Bezirk Huangpu, Guangzhou",
+      "phone_label": "Telefon",
+      "phone": "020-82179182",
+      "email_label": "E-Mail",
+      "email": "2388968640@qq.com",
+      "hours_label": "Öffnungszeiten",
+      "hours_days": "Montag bis Freitag",
+      "hours_am": "Vormittag: 8:00 – 12:00",
+      "hours_pm": "Nachmittag: 14:00 – 17:00",
+      "transit_label": "Anfahrt",
+      "metro_label": "U-Bahn",
+      "metro": "Linie 6, Station Suyuan, Ausgang B",
+      "bus_label": "Bus",
+      "bus": "Haltestelle Kaichuang Avenue (Sun Yat-sen Lingnan Hospital) — Linien 324, 333, 391, 506, 575, 943, 944, 946 und mehr"
+    }
+  },
   "footer": {
     "contact": "Kontakt",
     "address": "Tianhe Road Nr. 600, Bezirk Tianhe, Guangzhou, China",

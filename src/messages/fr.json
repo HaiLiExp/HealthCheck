@@ -52,6 +52,102 @@
       "brief": "Expert en dépistage cardiovasculaire et santé métabolique, avec une vaste expérience en programmes de santé pour cadres dirigeants."
     }
   },
+  "hospital_page": {
+    "hero": {
+      "title": "Centre de Gestion de la Santé",
+      "tagline": "Troisième Hôpital Affilié de l'Université Sun Yat-sen — Dépistage de santé de classe mondiale et services de gestion complets"
+    },
+    "overview": {
+      "title": "Présentation du Centre",
+      "philosophy": "Guidé par le principe « La santé est inestimable, la prévention d'abord » et un engagement envers l'éthique médicale et l'excellence, le Centre de Gestion de la Santé s'appuie sur la force médicale globale du Troisième Hôpital Affilié de l'Université Sun Yat-sen pour offrir des services de dépistage et de gestion de santé de haute qualité.",
+      "tianhe": {
+        "name": "Campus de Tianhe",
+        "details": "Situé au 4e étage du bâtiment principal de l'hôpital, couvrant environ 900 mètres carrés. Un environnement de dépistage complet en un seul lieu."
+      },
+      "luogang": {
+        "name": "Campus de Luogang (Hôpital Lingnan)",
+        "details": "Situé au rez-de-chaussée, aile est du bâtiment de consultations de l'Hôpital Lingnan, couvrant environ 1 400 mètres carrés. Installations modernes avec une expérience patient confortable."
+      },
+      "stats": {
+        "area": "Superficie totale (m²)",
+        "campuses": "Campus",
+        "specialties": "Spécialités médicales"
+      }
+    },
+    "facilities": {
+      "title": "Installations et Équipements",
+      "subtitle": "Équipements diagnostiques de pointe pour répondre à des besoins de dépistage variés",
+      "items": {
+        "ct": "Scanner spiralé à faible dose",
+        "endoscopy": "Endoscopie gastro-intestinale HD",
+        "tumor_markers": "Marqueurs tumoraux automatisés",
+        "ultrasound": "Imagerie par ultrasons",
+        "xray": "Radiographie numérique",
+        "mr": "Imagerie par résonance magnétique"
+      },
+      "departments_title": "Départements cliniques",
+      "departments_desc": "Le centre propose des examens spécialisés incluant la médecine interne, la chirurgie, l'ophtalmologie, l'ORL et la gynécologie. Tests fonctionnels : ECG, analyse de composition corporelle, densitométrie osseuse, dépistage non invasif du diabète et détection précoce de l'AVC. Services de laboratoire : hémogramme complet, biochimie, immunologie, cytologie, marqueurs infectieux et panels complets de marqueurs tumoraux."
+    },
+    "services": {
+      "title": "Nos Services",
+      "items": {
+        "personal": {
+          "title": "Bilan de santé personnel",
+          "desc": "Dépistage individuel complet avec forfaits personnalisés selon l'historique personnel et familial."
+        },
+        "group": {
+          "title": "Bilan de santé collectif",
+          "desc": "Programmes de dépistage pour entreprises et organisations avec planification efficace et rapports consolidés."
+        },
+        "entry": {
+          "title": "Examen médical d'embauche",
+          "desc": "Examens physiques d'entrée en emploi et fonction publique conformes à toutes les exigences réglementaires."
+        },
+        "chronic": {
+          "title": "Gestion des maladies chroniques",
+          "desc": "Suivi de l'hypertension, de l'hyperlipidémie, du diabète et des conditions précancéreuses avec plans d'intervention personnalisés."
+        },
+        "referral": {
+          "title": "Transfert prioritaire",
+          "desc": "Orientation prioritaire vers les spécialistes hospitaliers pour les résultats graves — sans file d'attente, accès direct aux experts."
+        },
+        "followup": {
+          "title": "Suivi et traçabilité",
+          "desc": "Rappels réguliers de contrôle, suivi par un gestionnaire de santé et ajustement des plans d'intervention."
+        }
+      }
+    },
+    "honors": {
+      "title": "Distinctions académiques",
+      "items": {
+        "0": "Centre de construction disciplinaire et d'innovation en gestion de la santé",
+        "1": "Centre de dépistage et de gestion de l'alliance santé pour la prévention du diabète",
+        "2": "Unité de coordination de l'alliance santé pour la prévention du cancer du poumon — Guangdong"
+      }
+    },
+    "gallery": {
+      "title": "Notre Environnement",
+      "image_alt": "Installation hospitalière"
+    },
+    "contact": {
+      "title": "Contact et Localisation",
+      "address_label": "Adresse et contact",
+      "address": "N° 2693, avenue Kaichuang, district de Huangpu, Guangzhou",
+      "phone_label": "Téléphone",
+      "phone": "020-82179182",
+      "email_label": "E-mail",
+      "email": "2388968640@qq.com",
+      "hours_label": "Horaires d'ouverture",
+      "hours_days": "Du lundi au vendredi",
+      "hours_am": "Matin : 8h00 – 12h00",
+      "hours_pm": "Après-midi : 14h00 – 17h00",
+      "transit_label": "Comment venir",
+      "metro_label": "Métro",
+      "metro": "Ligne 6, station Suyuan, sortie B",
+      "bus_label": "Bus",
+      "bus": "Arrêt avenue Kaichuang (Sun Yat-sen Lingnan Hospital) — Lignes 324, 333, 391, 506, 575, 943, 944, 946 et plus"
+    }
+  },
   "footer": {
     "contact": "Contactez-nous",
     "address": "600 Tianhe Road, District de Tianhe, Guangzhou, Chine",
