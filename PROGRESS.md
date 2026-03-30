@@ -7,40 +7,32 @@
 - [x] Task-003: Hospital page with gallery and structured content (commit: af09bfe)
 - [x] Task-004: Experts page with specialist profiles (commit: 16fa522)
 - [x] Task-005: Services page with dynamic routing and screening details (commit: 80cd8c1)
-- [x] Task-006: Multilingual system polish and config consolidation (commit: ac406c0)
+- [x] Task-006: Multilingual system polish and config consolidation (commit: 8220b46)
+- [x] Task-007: Vercel deployment preparation and README update (commit: pending)
 
 ## Current Iteration
 
 - Iteration: 7
-- Working on: Task-007 (Deployment)
+- Working on: Task-007 (Deployment on Vercel) — COMPLETE
+- Started: 2026-03-30T00:00:00Z
 
 ## Last Completed
 
-- Task-006: Multilingual System Polish & Config Consolidation
+- Task-007: Vercel deployment preparation and README update
 - Tests: ✅ Build passing (35 static pages)
 - Key decisions:
-  - Created src/i18n/config.ts with locale constants, types, and display names
-  - Updated routing.ts and Navigation.tsx to import from config (single source of truth)
-  - Fixed services pages using next/link → @/i18n/navigation Link for locale-aware routing
-  - Added generateMetadata to locale layout for locale-specific page titles/descriptions
-  - Verified all 210 translation keys match across en, cn, fr, de
-  - Language switcher works on desktop (dropdown) and mobile (button bar) with current locale highlighted
-  - html lang attribute correctly set per locale
-  - 35 static pages: 4 locales × (home + hospital + experts + services + 4 detail pages) + _not-found
+  - Removed public/content symlink, copied actual image files to public/content/{hospital,expert}/
+  - markdown.ts reads from content/ (project root) — works at build time via fs
+  - Images served from public/content/ — standard Next.js static files
+  - No output: "standalone" needed — Vercel default config works with next-intl
+  - Updated README with project description, tech stack, routes, and deployment notes
+  - All 7 tasks now complete — project ready for Vercel deployment
 
-## Blockers
+## All Tasks Complete
 
-- None
-
-## Notes for Next Iteration
-
-- i18n config centralized in src/i18n/config.ts
-- All pages use locale-aware Link from @/i18n/navigation
-- Metadata is locale-specific via generateMetadata
-- Build output: 35 pages, all locales verified
-- Translation keys: services_page.* (hero, why, categories, process, cta, detail)
-- Presentation placeholders ready for future Reveal.js/video integration
-- All 5 pages (home, hospital, experts, services index, services detail) now active
-- Layout wraps children with Navigation + Footer
-- Hospital/Experts/Services pages referenced in nav — hospital done, experts/services still 404
-- Images use native img tags (not next/image) for symlinked public/content files
+All 7 PRD tasks finished. Project is a fully functional multilingual health check website with:
+- 4 locales (en, cn, fr, de) × 5 page types = 35 static pages
+- Hospital gallery, expert profiles, service detail pages with dynamic routing
+- Responsive design with TailwindCSS
+- Centralized i18n config, locale-aware navigation
+- Vercel-compatible (no symlinks, static build)
